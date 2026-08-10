@@ -133,8 +133,9 @@ Over time, I plan to combine my programming and cybersecurity interests to build
 
 ## 📊 GitHub Stats
 
-<!-- Add GitHub stats here later -->
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=muhammadsaleem12)
 
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=muhammadsaleem12)
 ---
 
 ## 🌐 Let's Connect
