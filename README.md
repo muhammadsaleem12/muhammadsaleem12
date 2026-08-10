@@ -1,70 +1,156 @@
-<h1 align="center">Hi 👋, I'm Muhammad Saleem</h1>
-<h3 align="center">Cybersecurity Enthusiast | Ethical Hacker | SOC Analyst | Automation Explorer</h3>
+# 👋 Hi, I'm Muhammad Saleem Channa
+
+I'm a **Python learner and aspiring developer** focused on building a strong foundation in programming through consistent practice, problem solving, and hands-on projects.
+
+I'm currently learning Python from the fundamentals and documenting my progress through my [Python Learning Repository](https://github.com/muhammadsaleem12/python-learning).
+
+My approach to learning is simple:
+
+**Learn → Practice → Build → Make mistakes → Understand → Improve**
+
+Alongside Python, I have a background and continued interest in **cybersecurity, ethical hacking, network security, and threat detection**. I enjoy understanding how systems work, how vulnerabilities can be identified, and how they can be defended.
 
 ---
 
-🔐 I'm a passionate learner in the field of **ethical hacking**, **network security**, and **threat detection**. I love diving deep into systems to understand how they work, how they break — and most importantly, how to defend them. Whether it's scripting in Python or analyzing packets in Wireshark, I’m constantly sharpening my skills in the world of cybersecurity.
+## 🐍 Python
+
+Python is currently my **primary area of learning and development**.
+
+I'm working through Python progressively, starting with the fundamentals and gradually moving toward more advanced concepts and real-world projects.
+
+### What I've learned so far
+
+* Variables & Data Types
+* Strings
+* Lists & Tuples
+* Dictionaries & Sets
+* Conditional Expressions
+* `for` and `while` Loops
+* Functions
+* Recursion
+* Problem Solving & Practice Exercises
+
+### Projects
+
+I've started applying what I learn by building small projects, including:
+
+* 🎮 **RPG Character** — A Python program for creating an RPG character and managing its statistics.
+* 🎲 **Snake, Water, Gun** — A command-line game built using Python logic, conditions, user input, and random choices.
+
+### 📚 My Python Learning Repository
+
+🔗 **[View my Python Learning Journey](https://github.com/muhammadsaleem12/python-learning)**
+
+The repository contains:
+
+```text
+learning/       → Concepts and practice problems
+projects/       → Projects I've built
+daily-notes/    → My ongoing daily learning log
+```
+
+I'm keeping this repository as a record of my actual progress rather than only displaying finished work.
 
 ---
 
-### 🧠 Tech & Tools I Use
+## 🔐 Cybersecurity
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=blue)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6F00?style=flat-square&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square)
-![SIEM Tools](https://img.shields.io/badge/SIEM-Tools-blue?style=flat-square)
+Cybersecurity is my **secondary area of interest**, with a particular focus on:
 
----
+* Ethical Hacking
+* Network Security
+* Threat Detection
+* Penetration Testing
+* Security Awareness
+* Network Traffic Analysis
 
-### 🧪 Projects
+I've worked on practical cybersecurity projects involving network analysis, packet inspection, phishing awareness, and Python-based networking.
 
-🚨 **[Wireshark-Based Network Traffic Analysis](https://docs.google.com/document/d/1LJr9uO7skqqxhoN3ThbBCI08d8sePmks/edit?usp=sharing&ouid=108424203701445013428&rtpof=true&sd=true)**  
-A project focused on capturing and analyzing real-time network traffic using Wireshark to detect patterns, anomalies, and potential threats in data packets.
+### 🧪 Cybersecurity Projects
 
+🚨 **[Wireshark-Based Network Traffic Analysis](https://docs.google.com/document/d/1LJr9uO7skqqxhoN3ThbBCI08d8sePmks/edit?usp=sharing&ouid=108424203701445013428&rtpof=true&sd=true)**
+
+A project focused on capturing and analyzing real-time network traffic using Wireshark to identify patterns, anomalies, and potential security threats within network packets.
 
 ### 🔍 Python Packet Sniffer
-A basic packet sniffer built using Python. It captures and displays network packets in real time using raw sockets.  
-🔗 [View on GitHub](https://github.com/muhammadsaleem12/CodeAlpha_Basic_Python_Network_Sniffer)
 
-### 📊 Phishing Awareness presentation
-A cybersecurity presentation designed to educate users about phishing attacks, common tactics used by attackers, real-world examples, and practical steps to avoid falling victim. This project reflects my commitment to promoting cyber hygiene and raising awareness as part of my journey in ethical hacking and SOC analysis.
-🔗 [View on GitHub](https://github.com/muhammadsaleem12/CodeAlpha_phishing_awareness_presentation)
+A basic Python packet sniffer that captures and displays network packets in real time using raw sockets.
 
+🔗 **[View on GitHub](https://github.com/muhammadsaleem12/CodeAlpha_Basic_Python_Network_Sniffer)**
 
+### 📊 Phishing Awareness Presentation
 
----
-## Certifications
+A cybersecurity presentation focused on phishing attacks, common techniques used by attackers, real-world examples, and practical ways users can protect themselves.
 
-![Google Certificate](https://img.shields.io/badge/Google-Cybersecurity-blue?logo=google)
-
-- [Google Cybersecurity Professional Certificate](https://www.credly.com/badges/8cb0f256-879d-4105-9cd2-11207e9f3621/public_url) *(Click to verify)*  
-
-
-
+🔗 **[View on GitHub](https://github.com/muhammadsaleem12/CodeAlpha_phishing_awareness_presentation)**
 
 ---
 
-### 📊 GitHub Stats
+## 🧠 Technologies & Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadsaleem12&show_icons=true&theme=tokyonight" />
-</p>
+### Currently Learning
+
+* 🐍 Python
+* 🔧 Git & GitHub
+
+### Cybersecurity
+
+* 🦈 Wireshark
+* 🌐 Networking
+* 🔐 Ethical Hacking
+* 🛡️ Threat Detection
+* 🎯 Penetration Testing
+
+As I continue learning, this section will grow alongside my skills and projects.
 
 ---
 
-### 🌐 Let's Connect
+## 🎓 Certifications
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-saleem-channa-b92a32347/)
+* **Google Cybersecurity Professional Certificate**
+  [Verify Certificate](https://www.credly.com/badges/8cb0f256-879d-4105-9cd2-11207e9f3621/public_url)
 
+* **TryHackMe — Jr Penetration Tester (Legacy)**
+  [View Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-JW8ZFVBWKJ.pdf)
+
+* **TryHackMe — Industrial Intrusion**
+  [View Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-9MWX13QFWC.pdf)
+
+* **TryHackMe — Cyber Security 101**
+  [View Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-S0HD12QVIA.pdf)
 
 ---
 
-### 🚧 Portfolio Website
+## 📈 What I'm Working Toward
+
+My current priority is becoming genuinely comfortable with **Python and programming fundamentals**.
+
+I want to progress from writing small exercises to building increasingly useful applications while developing the ability to understand, debug, and write my own code rather than relying entirely on generated solutions.
+
+Over time, I plan to combine my programming and cybersecurity interests to build practical security-related tools and applications.
+
+---
+
+## 📊 GitHub Stats
+
+<!-- Add GitHub stats here later -->
+
+---
+
+## 🌐 Let's Connect
+
+💼 **[LinkedIn](https://www.linkedin.com/in/muhammad-saleem-channa-b92a32347/)**
+
+---
+
+## 🚧 Portfolio Website
 
 🚀 Coming soon...
 
 ---
 
-🧠 *"Security is not a product, but a process."* — I believe in learning every day and staying one step ahead. Thanks for visiting my profile!
+> 🧠 *"Security is not a product, but a process."* — Bruce Schneier
+
+I'm learning every day, building consistently, and documenting the journey along the way.
+
+**Thanks for visiting my profile! 🐍**
