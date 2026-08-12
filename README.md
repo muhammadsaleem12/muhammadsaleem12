@@ -28,6 +28,7 @@ I'm working through Python progressively, starting with the fundamentals and gra
 * `for` and `while` Loops
 * Functions
 * Recursion
+* File I/O
 * Problem Solving & Practice Exercises
 
 ### Projects
