@@ -36,6 +36,9 @@ I'm also interested in eventually combining Python and cybersecurity to build us
 
 ## 🎓 Certifications
 
+- **freeCodeCamp Python Developer Certification**  
+  [Verify Certificate](https://freecodecamp.org/certification/muhammadsaleem12/python-v9  )
+
 - **Google Cybersecurity Professional Certificate**  
   [Verify Certificate](https://www.credly.com/badges/8cb0f256-879d-4105-9cd2-11207e9f3621/public_url)
 
