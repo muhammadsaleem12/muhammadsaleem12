@@ -12,6 +12,8 @@ I'm documenting my Python journey and progress on GitHub as I continue learning 
 
 🐍 **[View My Python Learning Journey](https://github.com/muhammadsaleem12/python-learning)**
 
+🐍 **[My First Major Python Project](https://github.com/muhammadsaleem12/GroceryPOS)**
+
 ---
 
 ## 🐍 Python
